@@ -14,6 +14,8 @@ I build reliable AI-assisted engineering systems, agentic workflows, secure APIs
 ## Selected work
 
 - **[AI Harness](https://github.com/mdvcode/agents)** — a policy-governed system for running verified software tasks in local Git repositories, with task isolation, recovery checkpoints, quality gates, and explicit human approvals.
+- **[Clean aus Berlin](https://github.com/mdvcode/clean-aus-berlin)** — a production website case study built with Next.js, TypeScript, privacy-aware integrations, and Cloudflare-ready infrastructure.
+- **[Blockchain Truth Machine](https://github.com/mdvcode/blockchain-truth-machine)** — a Web3 case study connecting Django, wallet interactions, blockchain transactions, and IPFS storage.
 - **[Primest Lead Webhook](https://github.com/mdvcode/primest-lead-webhook)** — a Django service for filtering, validating, transforming, and forwarding lead data.
 - **[FHIR Patients](https://github.com/mdvcode/fhir-patients)** — a React and TypeScript application for browsing patient data from a FHIR R4 API.
 
